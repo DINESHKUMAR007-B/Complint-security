@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+outputs/eval40_*.csv
+.ipynb_checkpoints/
